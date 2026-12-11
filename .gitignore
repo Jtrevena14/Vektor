@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# Local SQLite price cache
+*.db
+*.sqlite3
+
+# Temporary chart output (see PLAN.md, Phase 4)
+docs/*.png
